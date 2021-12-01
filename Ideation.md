@@ -1,4 +1,4 @@
-# Idea and Website Plan
+## Idea and Website Plan
 
 _Our idea is to have a "tees and teas" store page where we can find the best t-shirts and the best tea, then put it together into a dynamic and easily navigable storefront._
 
