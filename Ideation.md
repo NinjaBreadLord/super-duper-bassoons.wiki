@@ -1,6 +1,6 @@
 # Idea and Website Plan
 
-### _Our idea is to have a "tees and teas" store page where we can find the best t-shirts and the best tea, then put it together into a dynamic and easily navigable storefront._
+_Our idea is to have a "tees and teas" store page where we can find the best t-shirts and the best tea, then put it together into a dynamic and easily navigable storefront._
 
 Ideas for additional features include:
 - A tea personality quiz to help people find what tea they like.
