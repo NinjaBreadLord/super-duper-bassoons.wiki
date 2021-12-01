@@ -20,3 +20,4 @@
 * When merging branches, sometimes merge conflicts will occur. In this case make sure you don't remove the other person's code and your own, try to incorporate both branches
 * If this can not be achieved, decide on which version to accept, and proceed to make changes on the new version if needed
 
+
