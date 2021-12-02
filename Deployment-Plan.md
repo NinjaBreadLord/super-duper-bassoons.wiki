@@ -1,3 +1,7 @@
+**The hardware we are using is AWS, or Amazon Web Services**
+
+**The frequency of our changes after deployment will vary depending on the additions we make. However, we plan on continuing to add changes to improve the website whenever possible.**
+
 # S3 Buckets
 **Buckets are used to store objects and data**
 **After creating a bucket, the name and region cannot be changed**
