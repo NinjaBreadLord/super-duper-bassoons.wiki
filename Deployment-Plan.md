@@ -1,14 +1,3 @@
-# Get a domain name
-* freenom.com is a valid option, but I'm not sure if it works for me
-* This step does not necessarily need to be first, but it probably should be because I need to input the domain name into the AWS Amplify Console.
-# Make AWS account
-* Go to "Host a static web app - With AWS Amplify Console"
-* Go to "Route 53" and click on "Create Hosted Zone"
-    * Then fill in the domain from freenom.com and choose a "Public Hosted Zone"
-* Once the hosted zone is created, find the list of NS (name servers)
-    * The website that the domain is from should have a section for NS, so replace that with the one copied from AWS.
-# AWS
-* Make account and navigate to "S3" on services
 # S3 Buckets
 **Buckets are used to store objects and data**
 **After creating a bucket, the name and region cannot be changed**
