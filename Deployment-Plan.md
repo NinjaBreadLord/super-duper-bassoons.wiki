@@ -60,4 +60,5 @@
 * Go back to the website where you got your domain name and find a section called "Name Servers." 
     * Copy the AWS NS records and change the existing NS records in your domain settings.
 **DO NOT COPY THE PERIOD AFTER THE NS RECORD**
+
 **This last process will probably take around an hour, so put that into consideration**
