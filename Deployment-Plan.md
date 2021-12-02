@@ -61,4 +61,4 @@
     * Copy the AWS NS records and change the existing NS records in your domain settings.
 **DO NOT COPY THE PERIOD AFTER THE NS RECORD**
 
-**This last process will probably take around an hour, so put that into consideration**
+**This last process will probably take around an hour, so take that into consideration.**
