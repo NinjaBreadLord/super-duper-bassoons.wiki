@@ -1,1 +1,2 @@
-Welcome to the super-duper-bassoons wiki!
+Welcome to the super-duper-bassoons Wiki!
+For our project, we're creating a website based around T-Shirts and Tea, with our website offering our audience information on the best deals in T-Shirts and Tea.
