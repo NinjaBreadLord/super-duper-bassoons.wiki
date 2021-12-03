@@ -17,4 +17,27 @@ Ideas for additional features include:
 ![Quiz Page Idea](https://user-images.githubusercontent.com/89223402/144310815-7e7692d6-b62b-44ef-805f-0e7cf71030e6.png)
 ***
 
+**
+Bootstrap lines can be used through javascript or CSS
+Base.html is the html that should be extended to every page
+Getbootstrap.com or use the nighthawk csp repository
+Blocks → Designer’s layout needs to be extended
+Need a layout and a Document describing the layout, the document is going to be shared across teammates and be placed in the wiki.
+
+Index.html is the absolute homepage
+
+Need a 404.html or an error page.
+
+Fragments for footer and the navbar
+
+Different locations in statics for assets / images.
+
+	.svg images carry over changes better than .png
+
+Extend layout to new html Pages
+
+
+
+Night mode, dark mode, high contrast mode
+
 > [Link to the slideshow with all pages](https://docs.google.com/presentation/d/18GsjNey4my-6l_y3RQ3Mv7tv_neOp6R5IrMjyFI8t5A/edit?usp=sharing)
