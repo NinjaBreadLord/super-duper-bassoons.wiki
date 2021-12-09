@@ -20,4 +20,10 @@
 * When merging branches, sometimes merge conflicts will occur. In this case make sure you don't remove the other person's code and your own, try to incorporate both branches
 * If this can not be achieved, decide on which version to accept, and proceed to make changes on the new version if needed
 
+## Scrumboard
+* Scrumboard is a way for teamates to see what they have to do. It is a good way of organizing tasks and issues.
+* If an idea or task has not been done yet, it goes in the "to do" area. Once started, it becomes "in progress."
+* Something becomes review ready when the issue or task is finished. You can then wait for the teacher or grader to view what you did. 
+* Something is done if it has been reviewed and everything is good.
+* "Deployed" is for things that have been deployed to the project.
 
