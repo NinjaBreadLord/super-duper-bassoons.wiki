@@ -38,6 +38,7 @@
 * Take the files from the website and go back to the S3 bucket, where all files from earlier can be uploaded.
 * After the files are uploaded, go to "Actions" -> "Make Public"
 * The bucket's resources that are available to public access can be seen on the "Permissions" tab
+
 **Guide to downloading files from IntelliJ:** https://www.jetbrains.com/help/idea/uploading-and-downloading-files.html
 # Static Website Hosting
 * Open the bucket and go to "Properties"
