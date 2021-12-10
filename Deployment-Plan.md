@@ -1,8 +1,8 @@
 **In the case that the Deployment Manager (Jun Lim) is unable to deploy, the list of people that are deploying are:**
-**- 1) Danny**
-**- 2) Lucas**
-**- 3) Rithwikh**
-**- 4) Everitt **
+**1) Danny**
+**2) Lucas**
+**3) Rithwikh**
+**4) Everitt **
 
 **The hardware we are using is AWS, or Amazon Web Services**
 
