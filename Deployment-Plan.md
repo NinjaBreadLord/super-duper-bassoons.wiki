@@ -4,7 +4,7 @@
 **1) Danny**
 **2) Lucas**
 **3) Rithwikh**
-**4) Everitt **
+**4) Everitt**
 
 **The hardware we are using is AWS, or Amazon Web Services**
 
