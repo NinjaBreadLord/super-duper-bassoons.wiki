@@ -46,6 +46,8 @@
         }
     ]
 }
+
+**The code above is formatted correctly only when entering editing for this wiki.**
 # Uploading Files
 * Take the files from the website and go back to the S3 bucket, where all files from earlier can be uploaded.
 * After the files are uploaded, go to "Actions" -> "Make Public"
