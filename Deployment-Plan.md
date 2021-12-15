@@ -1,9 +1,13 @@
 # This was my original plan for deployment. I ended up using EC2 instead of S3, so the process listed here is completely different from what I did.
 
 **In the case that the Deployment Manager (Jun Lim) is unable to deploy, the list of people that are in charge of deploying are:**
+
 **1) Danny**
+
 **2) Lucas**
+
 **3) Rithwikh**
+
 **4) Everitt**
 
 **The hardware we are using is AWS, or Amazon Web Services**
