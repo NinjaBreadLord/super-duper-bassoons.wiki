@@ -16,6 +16,7 @@
 * Branching is useful for multiple people working on any portion of the same project
 * After branching and making your changes, submit a pull request to request to be added back into the main branch
 * When branching, please follow this [guide](https://docs.github.com/en/desktop/contributing-and-collaborating-using-github-desktop/making-changes-in-a-branch/managing-branches)
+* When pull requesting always put info as to what you changed, the group(me) should look at the request and approve it or not
 
 ## Merge or Committing issues
 * When merging branches, sometimes merge conflicts will occur. In this case make sure you don't remove the other person's code and your own, try to incorporate both branches
