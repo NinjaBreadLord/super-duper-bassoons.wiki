@@ -1,1 +1,5 @@
-This page will have subpages with each person's or pair's wiki demonstrating their vocabulary competency and understanding.
+## Vocab Competency (w/ visual demonstrations)
+By Daniel Tsivkovski 
+***
+
+Vocab goes here
