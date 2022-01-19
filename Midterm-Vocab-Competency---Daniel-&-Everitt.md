@@ -5,6 +5,7 @@ By Daniel Tsivkovski and Everitt Cheng
 # Vocab goes here
 ## Daniel - 
 * Lossless Compression
+
 * Lossy Compression
 * Metadata
 * Code Sequence
