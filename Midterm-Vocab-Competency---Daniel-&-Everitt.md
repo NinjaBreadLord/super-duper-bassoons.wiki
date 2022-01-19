@@ -3,7 +3,7 @@ By Daniel Tsivkovski and Everitt Cheng
 ***
 
 # Vocab goes here
-Daniel - 
+## Daniel - 
 *Lossless Compression
 *Lossy Compression
 *Metadata
@@ -12,7 +12,7 @@ Daniel -
 *Procedural Abstraction
 *Linear Search
 *Library
-Everitt - 
+## Everitt - 
 *Binary
 *Hexadecimal
 *Bit
