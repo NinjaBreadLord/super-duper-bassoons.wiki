@@ -11,6 +11,8 @@
 
 - ***Blueprints***- Grouping and organizing templates. Templating. Helps organize files in intellij. Ex: routes, all the routes.py are an example of blueprinting.
 
+![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/static/assets/lucasp/Screenshot%202022-01-20%20105605.png)
+
 ## Ŕithwikh-
 - ***Binary/Hexadecimal***- Binary code is a representation of digital data through the use of two, or binary digits. In Computer Science, 0's and 1's are used to help us interact with computers. Hexadecimal, unlike Binary Code is Base 16, which makes it much more simple and less complicated to represent numerical values than with binary. Below is an example of Hexadecimal being used in our PBL, in which we used hexadecimal to represent colors.
 
