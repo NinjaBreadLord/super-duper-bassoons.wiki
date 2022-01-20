@@ -35,6 +35,13 @@
 ---
 
 ## Jun
+- Metadata - Data that provides information about other data. For example, if I said that I lived in San Diego, you would also know that I live in California and in America.
+- Computer Network, Parallel/Distributed computing
+    - Computer Network - Computers that are connected to a network for the sake of communication.
+    - Parallel/Distributed computing - Parallel computing is the process of running many processes at the same time. If there was a problem, the tasks can be split up among computers to reach a solution faster. Distributed computing is where components of a software system are shared among multiple computers. These components are connected, making them work as a single computer.
+
+![](https://www.oreilly.com/library/view/distributed-computing-in/9781787126992/assets/e1153739-f551-4f1f-a44a-8effcd193099.png)
+
 - CRUD - Essentially a way to interact/manage a database. 
     - C: Create something new (POST)
     - R: Read the newly created data (GET)
@@ -69,7 +76,12 @@ This would be an example of CRUD as the information is being read through the me
 
 This picture shows a request for API data that is returned as a response using JSON.
 
+- Protocol, TCP/IP, HTTP, GET, POST
+- Protocol - A set of rules for communication between computers.
 - TCP/IP - Stands for Transmission Control Protocol/Internet Protocol. It allows for two computers to communicate with each other. The IP is the address a computer is assigned, and the TCP's job is to send the data to this address.
+- HTTP - Hypertext Transfer Protocol. It is used to load web pages using hypertext links and gives users a way to interact with web resources.
+- GET - A request to receive data
+- POST - A response to the received data; it displays/updates the data onto the file.
 
 
     - Binary/Hexadecimal, Bit, Nibble, Byte
