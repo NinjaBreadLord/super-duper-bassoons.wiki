@@ -8,8 +8,16 @@ Lucas-
 Rithwikkh-
 Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression
 
-Jun- 
-- CRUD
+---
+
+## Jun- 
+- CRUD - Essentially a way to interact/manage a database. 
+ - C: Create something new (POST)
+ - R: Read the newly created data (GET)
+ - U: Update the data (PUT)
+ - D: Delete the data (DELETE)
+The commands in parantheses are the HTTPS equivalents.
+
 - MVC
 - FETCH
 - TCP/IP
