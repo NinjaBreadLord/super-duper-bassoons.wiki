@@ -15,6 +15,8 @@ By Daniel Tsivkovski and Everitt Cheng
 * Library
 ## Everitt - 
 * Binary
+
+
 * Hexadecimal
 * Bit
 * Nibble
