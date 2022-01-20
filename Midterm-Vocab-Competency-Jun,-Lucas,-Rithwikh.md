@@ -2,9 +2,11 @@
 - ***Procedures/Functions***- A procedure is a set of commands that can be used to carry out tasks. Functions return values after doing a task. 
 - ***Data/procedural Abstraction***- Data abstractioncan hide details of your choice, in the code, to show only essential information to the user.
 - ***Sort***- A process that organizes data in a certain order. By doing so, it allows information to be found easier.
+
 ![](https://media.geeksforgeeks.org/wp-content/uploads/insertionsort.png)
 
 - ***Search-Linear/Binary***- Linear search goes through each element by going through a sequential search. To find a certain element, you have to go through every element in the list to find it. Binary search calculates the middle element and sees if it is smaller or larger than the element that is being searched.
+
 ![](https://i.ytimg.com/vi/sSYQ1H9-Vks/mqdefault.jpg)
 
 - ***Blueprints***- Grouping and organizing templates. Templating. Helps organize files in intellij. Ex: routes, all the routes.py are an example of blueprinting.
