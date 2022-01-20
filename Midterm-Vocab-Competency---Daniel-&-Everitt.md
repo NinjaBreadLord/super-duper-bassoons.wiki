@@ -23,8 +23,9 @@ By Daniel Tsivkovski and Everitt Cheng
 * Binary Search - Process of finding values, first by sorting the list and then going to half-point. Check if this value is greater than or equal to the one looking for, and keep repeating the process until the value is found. 
 * Method - A procedure; Collection of coded statements that performs a specific task and then returns the value. 
 * CRUD - Stands for Create, Read, Update, Delete, all just editing or changing certain aspects of a Database
-** Create - Creating new records in a database
-** Read - Retrieve/read records from the database
-** Update - Modify existing records in the database
-** Delete - Deleting a record from the database
+    * Create - Creating new records in a database
+    * Read - Retrieve/read records from the database
+    * Update - Modify existing records in the database
+    * Delete - Deleting a record from the database
+
 
