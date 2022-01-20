@@ -12,7 +12,7 @@
 - ***Blueprints***- Grouping and organizing templates. Templating. Helps organize files in intellij. Ex: routes, all the routes.py are an example of blueprinting.
 
 ## Ŕithwikh-
-- *** Binary/Hexadecimal *** -
+- ***Binary/Hexadecimal***- A procedure is a set of commands that can be used to carry out tasks. Functions return values after doing a task. 
 
 , Bit, Nibble, Byte, Lossless/Lossy Compression
 
