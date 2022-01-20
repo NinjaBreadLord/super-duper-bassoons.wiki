@@ -55,14 +55,19 @@ This would be an example of CRUD as the information is being read through the me
 ![](https://csharpcorner-mindcrackerinc.netdna-ssl.com/UploadFile/a8024d/real-life-example-of-Asp-Net-mvc-5/Images/1.jpg)
 
 - Web API, REST, FETCH, Async, Request, Response
-    - Web API
+    - Web API - An application programming interface over the web. It can be accessed through HTTP protocol.
     - REST - REpresentational State Transfer. It is an architectural style that allows for computers to communicate with each other more easily. When a service interface meets the guidelines for REST, it is considered RESTful, and when an API meets these guidelines, it is considered a RESTapi.
     - FETCH - An HTTP command that gets data from a program, script, or device. 
-    - Async - 
-    - Request - 
-    - Response
-   
+    - Async - A function that operates independently of other programs. Output is returned when a "promise" is met. "A Promise which will be resolved with the value returned by the async function, or rejected with an exception thrown from, or uncaught within, the async function."
 
+![](https://www.baeldung.com/wp-content/uploads/sites/4/2020/07/sync.png)
+
+    - Request - In context: when data is requested.
+    - Response - In context: when data is received as a result of a request.
+   
+![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/templates/jun/Capture.PNG?raw=true)
+
+This picture shows a request for API data that is returned as a response using JSON.
 
 - TCP/IP - Stands for Transmission Control Protocol/Internet Protocol. It allows for two computers to communicate with each other. The IP is the address a computer is assigned, and the TCP's job is to send the data to this address.
 
