@@ -10,4 +10,9 @@ Lucas-
 Rithwikkh-
 Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression
 
-Jun-
+Jun- 
+- CRUD
+- MVC
+- FETCH
+- TCP/IP
+- REST
