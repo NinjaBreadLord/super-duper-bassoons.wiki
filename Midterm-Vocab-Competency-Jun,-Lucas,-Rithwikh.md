@@ -1,9 +1,9 @@
 ## Lucas-
-- Procedures/Functions
-- Data/procedural Abstraction
+- ***Procedures/Functions***- A procedure is a set of commands that can be used to carry out tasks. Functions return values after doing a task. 
+- Data/procedural Abstraction- Data abstractioncan hide details of your choice, in the code, to show only essential information to the user.
 - Sort
 - Search-Linear/Binary
-- **Blueprints**- Grouping and organizing templates. Templating. Helps organize files in intellij. Ex: routes, all the routes.py are an example of blueprinting.
+- ***Blueprints***- Grouping and organizing templates. Templating. Helps organize files in intellij. Ex: routes, all the routes.py are an example of blueprinting.
 
 Rithwikkh-
 Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression
