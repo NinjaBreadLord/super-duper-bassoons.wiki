@@ -15,7 +15,7 @@
 - ***Binary/Hexadecimal***- Binary code is a representation of digital data through the use of two, or binary digits. In Computer Science, 0's and 1's are used to help us interact with computers. Hexadecimal, unlike Binary Code is Base 16, which makes it much more simple and less complicated to represent numerical values than with binary. Below is an example of Hexadecimal being used in our PBL, in which we used hexadecimal to represent colors.
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/static/assets/rithwikh/Screen%20Shot%202022-01-20%20at%208.22.46%20AM.png)
 
-- ***Bit***- A bit is the smallest possible portion of data. Bit stands for binary digit, and as such, represents a value of either a 1 or a 0. Our IntelliJ file is 
+- ***Bit***- A bit is the smallest possible portion of data. Bit stands for binary digit, and as such, represents a value of either a 1 or a 0. Our IntelliJ file is 98,476,752 bytes, which we could convert to bits if we multiplied it by 8, since there are 8 bits in 1 byte.
 
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/static/assets/rithwikh/Screen%20Shot%202022-01-20%20at%208.31.43%20AM.png)
 ,= Bit, Nibble, Byte, Lossless/Lossy Compression
