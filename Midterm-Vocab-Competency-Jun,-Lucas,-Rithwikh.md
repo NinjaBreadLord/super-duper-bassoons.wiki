@@ -23,7 +23,7 @@
 
 - ***Lossy/Lossless Compression***- Both Lossy and Lossless Compression are intended to reduce the amount of data in a given set. Where the two types of compression differ is that Lossy Compression compresses data, however, removes portions of the data in the process. Lossless Compression, as its name implies, allows for no data to be lost when compressing a file.
 
-- ***Nibble***-
+- ***Nibble***- In Computer Science, a nibble is 4 bits, which is also half of a byte.
 
 ---
 
