@@ -75,9 +75,9 @@ This would be an example of CRUD as the information is being read through the me
 **    - Protocol, TCP/IP, HTTP, GET, POST**
     - Library, Dependencies, Import
 **    - Web API, REST, FETCH, Async, Request, Response**
-    - Blueprints
+    - ***Blueprints***
     - **MVC**
-    - Code Sequence, Procedures/Functions, Procedural Abstraction
+    - Code Sequence, ***Procedures/Functions, Procedural Abstraction***
     - OOP, Class, Attribute, Method, Object
     - **CRUD**
-    - Sort, Search-Linear/Binary
+    - ***Sort, Search-Linear/Binary***
