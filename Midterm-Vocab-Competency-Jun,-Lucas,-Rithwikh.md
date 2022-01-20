@@ -10,7 +10,7 @@ Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression
 
 ---
 
-## Jun- 
+## Jun
 - CRUD - Essentially a way to interact/manage a database. 
     - C: Create something new (POST)
     - R: Read the newly created data (GET)
