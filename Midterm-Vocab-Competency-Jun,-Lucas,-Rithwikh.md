@@ -13,6 +13,7 @@
 
 ## Ŕithwikh-
 - ***Binary/Hexadecimal***- Binary code is a representation of digital data through the use of two, or binary digits. In Computer Science, 0's and 1's are used to help us interact with computers. Hexadecimal, unlike Binary Code is Base 16, which makes it much more simple and less complicated to represent numerical values than with binary.
+![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/static/assets/rithwikh/Screen%20Shot%202022-01-20%20at%208.22.46%20AM.png)
 
 , Bit, Nibble, Byte, Lossless/Lossy Compression
 
