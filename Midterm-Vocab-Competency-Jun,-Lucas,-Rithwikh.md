@@ -70,14 +70,14 @@ This would be an example of CRUD as the information is being read through the me
     - Binary/Hexadecimal, Bit, Nibble, Byte
     - Data, Data Abstraction
     - Lossless/Lossy Compression
-    - Metadata
-    - Computer Network, Parallel/Distributed computing
-    - Protocol, TCP/IP, HTTP, GET, POST
+**    - Metadata**
+**    - Computer Network, Parallel/Distributed computing**
+**    - Protocol, TCP/IP, HTTP, GET, POST**
     - Library, Dependencies, Import
-    - Web API, REST, FETCH, Async, Request, Response
+**    - Web API, REST, FETCH, Async, Request, Response**
     - Blueprints
-    - MVC
+    - **MVC**
     - Code Sequence, Procedures/Functions, Procedural Abstraction
     - OOP, Class, Attribute, Method, Object
-    - CRUD
+    - **CRUD**
     - Sort, Search-Linear/Binary
