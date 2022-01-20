@@ -11,8 +11,10 @@
 
 - ***Blueprints***- Grouping and organizing templates. Templating. Helps organize files in intellij. Ex: routes, all the routes.py are an example of blueprinting.
 
-## Rithwikkh-
-Binary/Hexadecimal, Bit, Nibble, Byte, Lossless/Lossy Compression
+## Ŕithwikh-
+- *** Binary/Hexadecimal *** -
+
+, Bit, Nibble, Byte, Lossless/Lossy Compression
 
 ---
 
