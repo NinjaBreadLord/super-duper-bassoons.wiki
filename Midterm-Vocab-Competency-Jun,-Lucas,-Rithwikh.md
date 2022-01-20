@@ -21,7 +21,15 @@ The commands in parantheses are the HTTPS equivalents.
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/templates/jun/Capture.PNG?raw=true)
 
 This would be an example of CRUD as the information is being read through the method GET and creating/updating new information on the page displaying the API through the method POST.
-- MVC
-- FETCH
-- TCP/IP
-- REST
+- MVC - Stands for Model-View-Control/Controller. It undergoes 5 steps.
+1. User interacts with a view
+2. The view alerts the controller of a particular event
+3. The contoller then updates the model
+4. The model alerts the view that it has changed
+5. The view grabs the data from the model and updates itself
+
+![](https://csharpcorner-mindcrackerinc.netdna-ssl.com/UploadFile/a8024d/real-life-example-of-Asp-Net-mvc-5/Images/1.jpg)
+
+- FETCH - An HTTP command that gets data from a program, script, or device. 
+- TCP/IP - Stands for Transmission Control Protocol/Internet Protocol. It allows for two computers to communicate with each other. The IP is the address a computer is assigned, and the TCP's job is to send the data to this address.
+- REST - REpresentational State Transfer. It is an architectural style that allows for computers to communicate with each other more easily. When a service interface meets the guidelines for REST, it is considered RESTful, and when an API meets these guidelines, it is considered a RESTapi.
