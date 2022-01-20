@@ -12,7 +12,7 @@
 - ***Blueprints***- Grouping and organizing templates. Templating. Helps organize files in intellij. Ex: routes, all the routes.py are an example of blueprinting.
 
 ## Ŕithwikh-
-- ***Binary/Hexadecimal***- A procedure is a set of commands that can be used to carry out tasks. Functions return values after doing a task. 
+- ***Binary/Hexadecimal***- Binary code is a representation of digital data through the use of two, or binary digits. In Computer Science, 0's and 1's are used to help us interact with computers. Hexadecimal, unlike Binary Code is Base 16, which makes it much more simple and less complicated to represent numerical values than with binary.
 
 , Bit, Nibble, Byte, Lossless/Lossy Compression
 
