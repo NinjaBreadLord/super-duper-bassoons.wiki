@@ -21,7 +21,7 @@
 
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/static/assets/rithwikh/Screen%20Shot%202022-01-20%20at%208.31.43%20AM.png)
 
-- ***Lossy/Lossless Compression ***- Both Lossy and Lossless Compression are intended to reduce the amount of data in a given set. Where the two types of compression differ is that Lossy Compression compresses data, however, removes portions of the data in the process. Lossless Compression, as its name implies, allows for no data to be lost when compressing a file.
+- ***Lossy/Lossless Compression***- Both Lossy and Lossless Compression are intended to reduce the amount of data in a given set. Where the two types of compression differ is that Lossy Compression compresses data, however, removes portions of the data in the process. Lossless Compression, as its name implies, allows for no data to be lost when compressing a file.
 
 Nibble
 
