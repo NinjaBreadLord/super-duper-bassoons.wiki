@@ -97,12 +97,9 @@ This picture shows a request for API data that is returned as a response using J
 
 
 
-- Binary/Hexadecimal, Bit, Nibble, Byte
-- Data, Data Abstraction
-- Lossless/Lossy Compression
+
 - Library, Dependencies, Import
-- ***Blueprints***
-- Code Sequence, ***Procedures/Functions, Procedural Abstraction***
+- Code Sequence
 - ***Sort, Search-Linear/Binary***
 
 **_i deleted all the terms i did - jun_**
