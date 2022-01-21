@@ -34,7 +34,7 @@
 
 - ***Library***- A library in computer science is much like a book library, in that it's a collection of assets. In computer science, a library contains assets (such as code that has already been written) that can be utilized in a project.
 
-- ***Import***- 
+- ***Import***- In Computer Science importing is to bring in a file or asset into a computing file. In our PBL we imported pictures to improve the aesthetic of our webpage.
 ---
 
 ## Jun
@@ -101,7 +101,7 @@ This picture shows a request for API data that is returned as a response using J
 
 
 
-- Dependencies, Import
+- Dependencies
 - Code Sequence
 
 **_i deleted all the terms i did - jun_**
