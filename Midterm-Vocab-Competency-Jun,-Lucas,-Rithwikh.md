@@ -16,7 +16,7 @@
 
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/static/assets/lucasp/Screenshot%202022-01-20%20105605.png)
 
-- ***Dependencies***- 
+- ***Dependencies***- Dependencies are relationships among activities. They are the order that activities should be performed. Dependencies are also functionality, libraries, or pieces of code that are necessary for the code to work.
 
 - ***Code Sequences***- 
 
