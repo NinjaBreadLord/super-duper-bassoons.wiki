@@ -18,7 +18,7 @@
 
 - ***Dependencies***- Dependencies are relationships among activities. They are the order that activities should be performed. Dependencies are also functionality, libraries, or pieces of code that are necessary for the code to work.
 
-- ***Code Sequences***- 
+- ***Code Sequences***- Sequencing is carrying out things in order. Going through the steps in order. It must be the correct sequence or it will not be able to complete the algorithm. 
 
 ## Ŕithwikh-
 - ***Binary/Hexadecimal***- Binary code is a representation of digital data through the use of two, or binary digits. In Computer Science, 0's and 1's are used to help us interact with computers. Hexadecimal, unlike Binary Code is Base 16, which makes it much more simple and less complicated to represent numerical values than with binary. Below is an example of Hexadecimal being used in our PBL, in which we used hexadecimal to represent colors.
