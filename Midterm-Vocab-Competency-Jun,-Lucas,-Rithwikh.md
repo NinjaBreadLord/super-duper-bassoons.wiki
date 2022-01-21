@@ -100,7 +100,7 @@ This picture shows a request for API data that is returned as a response using J
 
 
 
-- Library, Dependencies, Import
+- Dependencies, Import
 - Code Sequence
 
 **_i deleted all the terms i did - jun_**
