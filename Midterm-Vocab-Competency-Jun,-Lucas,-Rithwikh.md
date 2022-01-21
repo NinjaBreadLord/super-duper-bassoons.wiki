@@ -94,17 +94,15 @@ This picture shows a request for API data that is returned as a response using J
 
     - Object - Can be a variable, data structure, function, or a method. They contain value and are referenced.
 
-    - Binary/Hexadecimal, Bit, Nibble, Byte
-    - Data, Data Abstraction
-    - Lossless/Lossy Compression
-    - **Metadata**
-    - **Computer Network, Parallel/Distributed computing**
-    - **Protocol, TCP/IP, HTTP, GET, POST**
-    - Library, Dependencies, Import
-    - **Web API, REST, FETCH, Async, Request, Response**
-    - ***Blueprints***
-    - **MVC**
-    - Code Sequence, ***Procedures/Functions, Procedural Abstraction***
-    - **OOP, Class, Attribute, Method, Object**
-    - **CRUD**
-    - ***Sort, Search-Linear/Binary***
+
+
+
+- Binary/Hexadecimal, Bit, Nibble, Byte
+- Data, Data Abstraction
+- Lossless/Lossy Compression
+- Library, Dependencies, Import
+- ***Blueprints***
+- Code Sequence, ***Procedures/Functions, Procedural Abstraction***
+- ***Sort, Search-Linear/Binary***
+
+**_i deleted all the terms i did - jun_**
