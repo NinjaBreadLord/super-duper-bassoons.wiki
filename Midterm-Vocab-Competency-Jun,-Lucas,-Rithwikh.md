@@ -100,12 +100,3 @@ This picture shows a request for API data that is returned as a response using J
 ![](https://i.ytimg.com/vi/_rsKeFaGx48/maxresdefault.jpg)
 
     - Object - Can be a variable, data structure, function, or a method. They contain value and are referenced.
-
-
-
-
-
-- Dependencies
-- Code Sequence
-
-**_i deleted all the terms i did - jun_**
