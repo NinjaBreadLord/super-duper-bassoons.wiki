@@ -32,6 +32,8 @@
 ![](https://gisgeography.com/wp-content/uploads/2015/09/Lossy-vs-Lossless-334x425.png)
 - ***Nibble***- In Computer Science, a nibble is 4 bits, which is also half of a byte.
 
+- ***Library***- A library in computer science is much like a book library, in that it's a collection of assets. In computer science, a library contains assets (such as code that has already been written) that can be utilized in a project.
+
 ---
 
 ## Jun
