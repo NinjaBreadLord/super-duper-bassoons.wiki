@@ -47,6 +47,7 @@
     - R: Read the newly created data (GET)
     - U: Update the data (PUT)
     - D: Delete the data (DELETE)
+
 The commands in parantheses are the HTTPS equivalents.
 
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/templates/jun/Capture.PNG?raw=true)
@@ -77,12 +78,21 @@ This would be an example of CRUD as the information is being read through the me
 This picture shows a request for API data that is returned as a response using JSON.
 
 - Protocol, TCP/IP, HTTP, GET, POST
-- Protocol - A set of rules for communication between computers.
-- TCP/IP - Stands for Transmission Control Protocol/Internet Protocol. It allows for two computers to communicate with each other. The IP is the address a computer is assigned, and the TCP's job is to send the data to this address.
-- HTTP - Hypertext Transfer Protocol. It is used to load web pages using hypertext links and gives users a way to interact with web resources.
-- GET - A request to receive data
-- POST - A response to the received data; it displays/updates the data onto the file.
+    - Protocol - A set of rules for communication between computers.
+    - TCP/IP - Stands for Transmission Control Protocol/Internet Protocol. It allows for two computers to communicate with each other. The IP is the address a computer is assigned, and the TCP's job is to send the data to this address.
+    - HTTP - Hypertext Transfer Protocol. It is used to load web pages using hypertext links and gives users a way to interact with web resources.
+    - GET - A request to receive data
+    - POST - A response to the received data; it displays/updates the data onto the file.
 
+- OOP, Class, Attribute, Method, Object
+    - OOP - Object-Oriented Programming. It is centered around creating data that contains both data and functions. If I were to have a class called "Sports," then the hypothetical objects would be "basketball, soccer, hockey." These objects can store data about these sports while also being closely linked to or even being functions of their own.
+    - Class - Used to describe various objects
+    - Attribute - Characteristics of an object, element, or file.
+    - Method - A procedure/function associated with a class.
+
+![](https://i.ytimg.com/vi/_rsKeFaGx48/maxresdefault.jpg)
+
+    - Object - Can be a variable, data structure, function, or a method. They contain value and are referenced.
 
     - Binary/Hexadecimal, Bit, Nibble, Byte
     - Data, Data Abstraction
@@ -95,6 +105,6 @@ This picture shows a request for API data that is returned as a response using J
     - ***Blueprints***
     - **MVC**
     - Code Sequence, ***Procedures/Functions, Procedural Abstraction***
-    - OOP, Class, Attribute, Method, Object
+    - **OOP, Class, Attribute, Method, Object**
     - **CRUD**
     - ***Sort, Search-Linear/Binary***
