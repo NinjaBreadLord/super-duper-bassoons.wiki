@@ -48,7 +48,7 @@
     - U: Update the data (PUT)
     - D: Delete the data (DELETE)
 
-The commands in parantheses are the HTTPS equivalents.
+The commands in parantheses are the HTTP equivalents.
 
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/templates/jun/Capture.PNG?raw=true)
 
