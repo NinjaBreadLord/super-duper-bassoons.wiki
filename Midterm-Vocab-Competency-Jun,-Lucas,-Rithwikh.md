@@ -100,4 +100,4 @@ This picture shows a request for API data that is returned as a response using J
 ![](https://i.ytimg.com/vi/_rsKeFaGx48/maxresdefault.jpg)
 
     - Object - Can be a variable, data structure, function, or a method. They contain value and are referenced.
-    - Procedural Abstraction - Functions that have a definitive purpose, but the user is not aware of how it functions. An example is print, which displays the information, but the actual displaying is not shown.
+    - Procedural Abstraction - Functions that have a definitive purpose, but the user is not aware of how it functions. An example is print, which displays the information, but the actual displaying process is not shown.
