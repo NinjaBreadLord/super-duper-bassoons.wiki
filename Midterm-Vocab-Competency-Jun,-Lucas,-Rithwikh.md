@@ -100,6 +100,5 @@ This picture shows a request for API data that is returned as a response using J
 
 - Library, Dependencies, Import
 - Code Sequence
-- ***Sort, Search-Linear/Binary***
 
 **_i deleted all the terms i did - jun_**
