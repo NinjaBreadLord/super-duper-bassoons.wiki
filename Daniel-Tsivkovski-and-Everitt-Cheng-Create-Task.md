@@ -5,6 +5,15 @@
 * This array is then added up in a for loop and the total is printed
 * If statement to see if the price is over a certain amount, if so then a coupon can be applied
 
+# Requirements
+| Requirements| How We Met Them |
+| ------------- | ------------- |
+| Use of List/Collection Types  | We used a Dictionary that is referenced later|
+| Input  | User input bar and assigns input to a variable  |
+| Procedure | We have a function that takes input and calculates |
+| Algorithm | We have all sequencing, selection(if/else), and iteration(for loop) |
+| Calls to procedure | Button created calls to our procedure with an input |
+| Instruction for output | Description provided |
 
 # Encountered Issues
 * When inputting an item that is not defined within the dictionary, it returns an undefined result
