@@ -6,7 +6,7 @@ Some issues that I've encountered so far are getting the API to function properl
 
 
 
-| Requirement | Presence in Code | Commits |
+| Requirement | Presence in Code | 🗿 |
 |:-----|:----------------------|:---------|
 |Instructions for Input|In my create task, my games instruct the user to provide inputs in order to progress the game; the inputs are in the form of characters, such as those from the alphabet, which are tied to numerical values through a function |
 | Use of at least one List| For lists I have a list of values, in the form of the names of specific types of clothing and tea for my games that that the user has to try and guess | 
