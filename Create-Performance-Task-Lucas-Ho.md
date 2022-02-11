@@ -10,6 +10,7 @@
 
 ## Problem encountered
 * I found it very difficult to get the functions to work. For example, when I clicked "yes," the response wouldn't happen, and I had to search up how to do it. However, I was having trouble with that, so it took me a long time.
+* Maybe add better descriptions of the shirt on the main t-shirt page to better understand the shirt.
 
 ## Commits
 * [Final](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/96754554f23d7b81338d7a2f3a2b0c855ee1d87d)
