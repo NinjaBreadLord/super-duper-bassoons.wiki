@@ -9,3 +9,4 @@
 # Encountered Issues
 * When inputting an item that is not defined within the dictionary, it returns an undefined result
 * Fix by telling user if input is incorrect and disregarding the item within the total 
+
