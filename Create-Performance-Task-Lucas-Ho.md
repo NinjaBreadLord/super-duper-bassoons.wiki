@@ -17,6 +17,9 @@
 ###
 ## Pictures
 ![image](https://user-images.githubusercontent.com/77864093/153552057-035e8374-90ac-4865-8831-47e1639aa091.png)
-Here is the first question which you would have to answer based on what shirt you are thinking of.
+
+* Here is the first question which you would have to answer based on what shirt you are thinking of.
+
 ![image](https://user-images.githubusercontent.com/77864093/153552136-8c619c2a-a37a-409b-8b47-01d1f1a7beeb.png)
-Then, after clicking one of the buttons, it would get a response, which could take you to the next question.
+
+* Then, after clicking one of the buttons, it would get a response, which could take you to the next question.
