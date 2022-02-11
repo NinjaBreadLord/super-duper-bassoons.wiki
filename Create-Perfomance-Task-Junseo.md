@@ -5,7 +5,7 @@
     - In order for the user to win this discount, they must complete the game, following the instructions.
 
 ***
-### How it works:
+### How it works
 * A user will interact with cards that are laid out on the screen.
 * They will have only one chance to look at a card.
 * They will then have a chance to click another card to see if the two cards match.
