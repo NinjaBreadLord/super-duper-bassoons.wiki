@@ -5,15 +5,8 @@ Some issues that I've encountered so far are getting the API to function properl
 
 
 
-| Requirement | Presence in Code |
-|:-----:|:----------------------:|:-----:|
 
-| Lucas Ho | [Tasks](https://github.com/NinjaBreadLord/super-duper-bassoons/issues/30) | [(Tea Added)](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/1274863fc8aebb3e09462922995d490af760b93e) |
-
-
-
-
-| Name | Tasks | Commits |
+| Requirement | Presence in Code | Commits |
 |:-----|:----------------------|:-----:|
 | Lucas Ho | [Tasks](https://github.com/NinjaBreadLord/super-duper-bassoons/issues/53) | [Color search](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/ec3c4b9f414da763cf128b563e6a498379a6ca4a), [Long Sleeve](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/42230a2037448ee6a33ae12108efa2470c47bce2)
 | Lucas Huang | [Tasks](https://github.com/NinjaBreadLord/super-duper-bassoons/issues/53) | [T-Shirt Pictures Fixed](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/70471f31391fe3c1261a423683ea4cc098bb1aa2), [Google Translate](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/b19e43c565d7907bd3459b91e1440a5e97ee757b)
