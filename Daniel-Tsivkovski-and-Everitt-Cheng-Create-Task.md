@@ -10,6 +10,9 @@
 * When inputting an item that is not defined within the dictionary, it returns an undefined result
 * Fix by telling user if input is incorrect and disregarding the item within the total 
 
+# Runtime
+When the deployed website is updated, the runtime will be on [here](https://superduperbassoons.tk/daniel/createtask) or [here](https://superduperbassoons.tk/everitt/createtask)
+
 # Commits 
 _Everitt and I both worked on the same machine most of the time, so commits will be shown as @dtsivkovski even though **both of us worked on it.**_
 
