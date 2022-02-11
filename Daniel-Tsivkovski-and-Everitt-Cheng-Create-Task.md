@@ -11,7 +11,7 @@
 * Fix by telling user if input is incorrect and disregarding the item within the total 
 
 # Commits 
-_Everitt and I both worked on the same machine most of the time, so commits will be shown as @dtsivkovski even though both of us worked on it._
+_Everitt and I both worked on the same machine most of the time, so commits will be shown as @dtsivkovski even though **both of us worked on it.**_
 
 * [Creation of Page](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/a5332f4a083ea655715bca7ffd52ccef6ec5ab44)
 * [Styling](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/8159113086ba4164aad443a9fd04ee38c267a816)
