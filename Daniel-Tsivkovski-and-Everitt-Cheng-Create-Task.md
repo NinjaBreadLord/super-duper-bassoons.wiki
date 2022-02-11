@@ -9,6 +9,7 @@
 # Encountered Issues
 * When inputting an item that is not defined within the dictionary, it returns an undefined result
 * Fix by telling user if input is incorrect and disregarding the item within the total 
+* The input is also case-sensitive, so a potential fix would be to convert all possible inputs to lowercase before checking searching for it in the dictionary.
 
 # Runtime
 When the deployed website is updated, the runtime will be on [here](https://superduperbassoons.tk/daniel/createtask) or [here](https://superduperbassoons.tk/everitt/createtask)
