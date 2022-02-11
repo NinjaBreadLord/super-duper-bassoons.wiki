@@ -9,12 +9,14 @@
 * A user will interact with cards that are laid out on the screen.
 * They will have only one chance to look at a card.
 * They will then have a chance to click another card to see if the two cards match.
+
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/eae82b2c56a8afc362814301fecb3a2c71e3f3e8/static/assets/Jun/ex.png?raw=true)
 
 This picture can be used as reference; the black cards are ones that have yet to be unturned, while the white card shown has been turned around. -> In this situation, the user would have 1 try to match this white card to another white card from the unturned pool of cards.
 
 * The user will then proceed to click a different card, hoping it to be a match
     - If it is a match, then both cards will be flipped up, eliminating them from the possible matches.
+
 ![](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/eae82b2c56a8afc362814301fecb3a2c71e3f3e8/static/assets/Jun/ex2.png?raw=true)
 
 The screen would look something like this if that were to happen.
