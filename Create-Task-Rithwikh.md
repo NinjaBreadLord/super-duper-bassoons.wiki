@@ -6,7 +6,8 @@ Some issues that I've encountered so far are getting the API to function properl
 
 
 | Requirement | Presence in Code |
-|:-----|:----------------------|:-----:|
+|:-----:|:----------------------:|:-----:|
+
 | Lucas Ho | [Tasks](https://github.com/NinjaBreadLord/super-duper-bassoons/issues/30) | [(Tea Added)](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/1274863fc8aebb3e09462922995d490af760b93e) |
 
 
