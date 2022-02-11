@@ -1,7 +1,7 @@
 ## What it is
 * A fun guessing game. Kind of like guess who.
 * Answer "yes/no" questions that respond when you click them.
-* From the list of 4 shirts, you think of one shirt.
+* From the list of 4 shirts you think of one shirt.
 * Then, you go through the questions and answer honestly.
 * The game tries to guess which shirt you are thinking of.
 ###
