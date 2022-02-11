@@ -14,6 +14,7 @@
 | Algorithm | We have all sequencing, selection(if/else), and iteration(for loop) |
 | Calls to procedure | Button created calls to our procedure with an input |
 | Instruction for output | Description provided |
+| Comments and Acknowledgements | Present throughout the code |
 
 # Encountered Issues
 * When inputting an item that is not defined within the dictionary, it returns an undefined result
