@@ -24,4 +24,5 @@ _Everitt and I both worked on the same machine most of the time, so commits will
 * [Small Fixes and Rounding](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/495e29c393444eb9c2dda60e19526ca4bcd24d93)
 * [Conditional + Visual Changes](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/32afd2e33c9cec712513943ebd305194a1231545)
 * [Small Visual Fixes](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/43a7acfcd80c74aeed52b14b29e2d21050fdb42b)
+* [More Small Fixes](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/32afd2e33c9cec712513943ebd305194a1231545)
 
