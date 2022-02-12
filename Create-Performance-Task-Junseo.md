@@ -31,3 +31,15 @@ This is what the front-end would look like if the user chose a card that was not
 The two cards would be flipped back over, and the user would have to try a different variation to get a match, without being able to turn over the cards that they have already chosen.
 
 * This will be unique to our website because the red, white, and black boxes shown to model as an example will be replaced with pictures of tea and tee. This will help the user learn more about the tea and tee we have available while also having an opportunity to receive a discount.
+
+
+# Requirements
+| Requirements| How I plan on meeting them |
+| ------------- | ------------- |
+| Use of List/Collection Types  | Using the database to access images in a random order |
+| Input  | User input is done through the cards  |
+| Procedure | Functions that take the input and produce an output as a result |
+| Algorithm | Will have iteration, sequencing, and Javascript functions |
+| Calls to procedure | Card calls to procedure based on input |
+| Instruction for output | Will provide instructions |
+| Comments and Acknowledgements | Will be present throughout the code |
