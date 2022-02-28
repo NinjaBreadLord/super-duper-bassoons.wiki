@@ -24,4 +24,5 @@ Some issues that I've encountered so far are getting the API to function properl
 * [Routing of Page through Python as well as Integration into Webpage](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/f294298b90f9d2fa95b90135278fbaffc4c51c0d)
 * [SASS integration](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/ce3fe9e61da38f890d0ded6c8c5acf1daedb7161)
 * [Additional Edition added](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/1c372192cc431ef04f9f311cfa9bdf369327c924)
+* [SCSS CSS Generation](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/53fcc9cfcd9846e9fbabf991ad02e66c1538d5cb)
 
