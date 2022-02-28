@@ -17,8 +17,13 @@ Some issues that I've encountered so far are getting the API to function properl
 | Instruction for Output | The output is determined by the inputs that are provided to the program by the user; if the user provides all of the correct required inputs, an output is returned in the form of strings, which congratulate the user, however, if not all of the correct required inputs are provided, then an output prompting the user to try again is displayed. |
 | Commenting | Used in order to explain the code for new readers of the code. |
 
-# Commits 
 
+# Issues Faced
+Some issues that I've encountered so far are getting the API to function properly and correctly load the assets. The functionality of my webpage also is something that i've faced issues with, as sometimes the layout of the page gets messed up and the style of the webpage gets skewed.
+ 
+
+# Commits 
+ 
 
 * [Creation of Page](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/9eff7c9e806d17d13e8304cf06087ec5597c444d)
 * [Routing of Page through Python as well as Integration into Webpage](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/f294298b90f9d2fa95b90135278fbaffc4c51c0d)
