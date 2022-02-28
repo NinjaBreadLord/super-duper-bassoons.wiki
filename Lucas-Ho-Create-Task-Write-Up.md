@@ -25,3 +25,6 @@
 * The condition for the second call is that if that button is clicked, then it goes through the function and executes the function. If the button is clicked, then the function will work.
 * The result for the first call is for the data of the searched shirt to appear. Once the function has been done, and all the conditions are met for the call, then the function goes through the procedure and makes certain rows appear. 
 * The result for the second call is for new questions and buttons to appear. If a user clicks the yes button, it will take them to the next question until the game guesses the shirt. 
+
+## Video
+https://youtu.be/nxupFfBYfZ0
