@@ -9,7 +9,7 @@ Some issues that I've encountered so far are getting the API to function properl
 # Requirements
 | Requirements| Implementation |
 | ------------- | ------------- |
-| Use of List/Collection Types  | We used a Dictionary that is referenced later|
+| Use of List/Collection Types  | A list was used for the initialization and establishment of sets of strings that would later be randomly picked for usage|
 | Input  | User input bar and assigns input to a variable  |
 | Procedure | We have a function that takes input and calculates |
 | Algorithm | We have all sequencing, selection(if/else), and iteration(for loop) |
