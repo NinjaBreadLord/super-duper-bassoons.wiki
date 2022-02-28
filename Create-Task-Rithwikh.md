@@ -12,7 +12,7 @@ Some issues that I've encountered so far are getting the API to function properl
 | Use of List/Collection Types  | A list was used for the initialization and establishment of sets of strings that would later be randomly picked for usage|
 | Input  | Users input characters into the program via a prompt displayed by the code, which asks for keyboard input. |
 | Procedure | A function that takes user input and provides a response to the input is present |
-| Algorithm | We have all sequencing, selection(if/else), and iteration(for loop) |
+| Algorithm | There are algorithmic elements present in the coded program with the most prominent element being the conditional statements that are used throughout the code. In the program, the code calls on if and else statements in order to verify the inputs of the users and deliver a response to the inputs. |
 | Calls to Procedure | Button created calls to our procedure with an input |
 | Instruction for Output | Description provided |
 | Comments and Acknowledgements | Present throughout the code |
