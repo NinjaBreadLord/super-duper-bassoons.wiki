@@ -13,7 +13,7 @@ Some issues that I've encountered so far are getting the API to function properl
 | Input  | Users input characters into the program via a prompt displayed by the code, which asks for keyboard input. |
 | Procedure | A function that takes user input and provides a response to the input is present |
 | Algorithm | There are algorithmic elements present in the coded program with the most prominent element being the conditional statements that are used throughout the code. In the program, the code calls on if and else statements in order to verify the inputs of the users and deliver a response to the inputs. Iteration in the code takes place when the algorithm is repeated multiple times until the user completes the input or runs out of tries to provide an input. The sequencing of the code takes place when the input is returned in a specific order to deliver a response. |
-| Calls to Procedure | Button created calls to our procedure with an input |
+| Calls to Procedure | The interaction with buttons determines the calls to procedures as different buttons result in different calls to procedure, the inputs presented determine which procedure is run. |
 | Instruction for Output | Description provided |
 | Comments and Acknowledgements | Present throughout the code |
 
