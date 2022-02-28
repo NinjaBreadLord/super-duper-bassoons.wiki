@@ -10,7 +10,7 @@ Some issues that I've encountered so far are getting the API to function properl
 | Requirements| Implementation |
 | ------------- | ------------- |
 | Use of List/Collection Types  | A list was used for the initialization and establishment of sets of strings that would later be randomly picked for usage|
-| Input  | User input bar and assigns input to a variable  |
+| Input  | Users input characters into the program via a prompt displayed by the code, which asks for keyboard input. |
 | Procedure | We have a function that takes input and calculates |
 | Algorithm | We have all sequencing, selection(if/else), and iteration(for loop) |
 | Calls to Procedure | Button created calls to our procedure with an input |
