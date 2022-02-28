@@ -21,4 +21,5 @@ Some issues that I've encountered so far are getting the API to function properl
 
 
 * [Creation of Page](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/9eff7c9e806d17d13e8304cf06087ec5597c444d)
+* [Routing of Page through Python](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/f294298b90f9d2fa95b90135278fbaffc4c51c0d)
 * [Routing of Page through Python] (https://github.com/NinjaBreadLord/super-duper-bassoons/commit/f294298b90f9d2fa95b90135278fbaffc4c51c0d)
