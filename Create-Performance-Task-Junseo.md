@@ -39,10 +39,10 @@ The two cards would be flipped back over, and the user would have to try a diffe
 | Use of List/Collection Types  | Using the database to access images in a random order |
 | Input  | User input is done through the cards  |
 | Procedure | Functions that take the input and produce an output as a result |
-| Algorithm | Will have iteration, sequencing, and Javascript functions |
+| Algorithm | Iteration of image display, sequencing of image backs, and Javascript functions to flip images and match them |
 | Calls to procedure | Card calls to procedure based on input |
-| Instruction for output | Will provide instructions |
-| Comments and Acknowledgements | Will be present throughout the code |
+| Instruction for output | Instructions on screen |
+| Comments and Acknowledgements | Present throughout the code |
 
 ---
 [Final code*](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/994fc5870d4667ac66be7398405d24dda9148cea)
