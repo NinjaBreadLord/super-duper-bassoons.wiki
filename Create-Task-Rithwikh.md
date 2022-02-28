@@ -76,8 +76,10 @@ The written procedure contributes much to the program as it makes up a large par
 ![Code](https://github.com/NinjaBreadLord/super-duper-bassoons/blob/main/static/assets/rithwikh/Screen%20Shot%202022-02-27%20at%209.11.31%20PM.png)
 
 
+The first call to data takes place in the form of the buttons on the page, which have procedures that are called upon and allow for the button to carry out the actions and be interact-able to the user. In order to display an output result, the condition that has to be met is that the user must click on the button in order for the procedure to run. The end result of the procedure of the button is that the user is directed to 
+a different page, or is able to interact with the program being able to do things such as restart the game and load a new word into the game.
 
-
+The second call to data
 
 
 
