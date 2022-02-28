@@ -79,7 +79,7 @@ The written procedure contributes much to the program as it makes up a large par
 The first call to data takes place in the form of the buttons on the page, which have procedures that are called upon and allow for the button to carry out the actions and be interact-able to the user. In order to display an output result, the condition that has to be met is that the user must click on the button in order for the procedure to run. The end result of the procedure of the button is that the user is directed to 
 a different page, or is able to interact with the program being able to do things such as restart the game and load a new word into the game.
 
-The second call to data
+The second call to data takes place in the for of the actual word game which prompts the user for input in the form of letters. The procedures that are called upon allow for the user to interact with the actual program. In order to display an output result, the condition that has to be met is that the user must provide input to the function by typing in a letter. The end result of the procedure of the input of letters is that the user gets prompted with whether or not their guess is correct, and the website outputs and displays the result of their guesses. If the user correctly guesses all of the letters, the procedure prompts them with a congratulatory notification and a popup to play again, and if the user doesn't, the correct word is displayed and the user is prompted with a popup to play again.
 
 
 
