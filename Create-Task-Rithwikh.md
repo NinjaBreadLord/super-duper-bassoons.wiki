@@ -34,4 +34,47 @@ Some issues that I've encountered so far are getting the API to function properl
 
 # Writeup
 
+3a:
+
+The overall purpose of the program is to recommend to the webpage's audience a product that can be found on the website, in a fun and interactive way that also engages the audience.
+
+The program uses Javascript to help the user interact with the webpage and provides inputs to the users in the form of buttons which help the user navigate, as well as character input, which takes inputs from the user which are used by the javascript functionality in order to run the interaction.
+
+The webpage has several forms of input,through the use of javascript functions. The buttons act as a form of input and help direct the user around the webpage, and the input of the characters into the coded game are used to determine and output the user's performance on the game and their results.
+
+
+3b:
+I.  const words = ['javascript', 'html', 'github', 'intellij', 'compsci', 'css', 'python', 'binary', 'hexadecimal', 'sassybootsrap', 'codecodecode', 'pbl'];
+
+
+
+Ii. let selectedWord = words[Math.floor(Math.random() * words.length)];
+
+
+   const innerWord = wordE1.innerText.replace(/\n/g, '');
+
+   if(innerWord === selectedWord){
+       finalMessage.innerText = 'You won! 🗿🔥💪😳';
+       popup.style.display= 'flex';
+   }
+}
+
+
+Iii. I used arrays in order to contain data in the form of strings, storing words that the Javascript functionality would interact with in order to make the game function. The data from the list established set words that the user has to try and guess in order to progress their position in the game and help them win. The list that I used in my code helps to reduce the complexity of the code because it ties lots of data together and prevents me from having to use lots of variables to write a program. By using lists in the code, all the data is inherently rendered abstracted and the complexity of the code is reduced, as the code becomes much more legible to peers and other readers of the code.
+
+3c.
+
+The written procedure contributes much to the program as it makes up a large part of the infrastructure of the program. Since the idea of the program is to create a guessing word game, the algorithm provides the code segment for the displaying of the letters as the user inputs characters into the program. The algorithm implemented in the procedure uses identifiers in order to identify elements of the program and then uses javascript algorithms in the form of conditional statements which provide actions that are carried out by the program in every situation. One example is when the code uses an if statement on whether the selected word includes the correct letter of the randomized word. If the selected word matches one or more of the correct letters in the randomized word, the letter is revealed, and if not, the else statement displays a notification that tells the user that the letter they chose is incorrect.
+
+
+
+3d.
+ 
+
+
+
+
+
+
+
 
