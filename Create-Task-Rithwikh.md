@@ -32,7 +32,7 @@ Some issues that I've encountered so far are getting the API to function properl
 * [SCSS CSS Generation](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/53fcc9cfcd9846e9fbabf991ad02e66c1538d5cb)
 
 
-# Writeup and Code
+# Writeup and Code (1 min Video link on Slack)
 
 * [Code](https://github.com/NinjaBreadLord/super-duper-bassoons/commit/f294298b90f9d2fa95b90135278fbaffc4c51c0d)
 
