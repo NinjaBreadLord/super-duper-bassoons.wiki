@@ -15,7 +15,7 @@ Some issues that I've encountered so far are getting the API to function properl
 | Algorithm | There are algorithmic elements present in the coded program with the most prominent element being the conditional statements that are used throughout the code. In the program, the code calls on if and else statements in order to verify the inputs of the users and deliver a response to the inputs. Iteration in the code takes place when the algorithm is repeated multiple times until the user completes the input or runs out of tries to provide an input. The sequencing of the code takes place when the input is returned in a specific order to deliver a response. |
 | Calls to Procedure | The interaction with buttons determines the calls to procedures as different buttons result in different calls to procedure, the inputs presented determine which procedure is run. |
 | Instruction for Output | The output is determined by the inputs that are provided to the program by the user; if the user provides all of the correct required inputs, an output is returned in the form of strings, which congratulate the user, however, if not all of the correct required inputs are provided, then an output prompting the user to try again is displayed. |
-| Comments and Acknowledgements | Present throughout the code |
+| Commenting | Used in order to explain the code for new readers of the code. |
 
 # Commits 
 
