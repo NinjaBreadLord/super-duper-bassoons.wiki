@@ -11,7 +11,7 @@ Some issues that I've encountered so far are getting the API to function properl
 | ------------- | ------------- |
 | Use of List/Collection Types  | A list was used for the initialization and establishment of sets of strings that would later be randomly picked for usage|
 | Input  | Users input characters into the program via a prompt displayed by the code, which asks for keyboard input. |
-| Procedure | We have a function that takes input and calculates |
+| Procedure | A function that takes user input and provides a response to the input is present |
 | Algorithm | We have all sequencing, selection(if/else), and iteration(for loop) |
 | Calls to Procedure | Button created calls to our procedure with an input |
 | Instruction for Output | Description provided |
