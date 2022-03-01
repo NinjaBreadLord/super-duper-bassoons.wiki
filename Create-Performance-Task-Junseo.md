@@ -1,3 +1,5 @@
+Create task video
+
 ### Performance Task Idea: Memory Game
 * My performance task centers around a memory game for our website.
 * The page will be in the form of a pop-up that activates when a user first visits either one of the store pages.
